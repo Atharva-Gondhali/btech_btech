@@ -1,0 +1,36 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+data/
+outputs/
+outputs_transformer/
+data.7z
+data_zenedo
+data_multiscale/
+swin_embeddings_normalized.h5
+swin_finetuned_embeddings.h5
+swin_finetuned_embeddings_model.pth 
+mil_transformer_from_embeddings.pth
+mil_transformer_from_embeddings_attn.pth
+mil_transformer_from_embeddings_attn_tuned.pth
+multiscale_mil_transformer.pth
+swin_finetuned_model.pth
+Data_Preprocessed_Multi/
+embeddings_npy/
+embeddings_projected_npy/
+*.pt
+*.json
+*csv
+checkpoints/
+.vscode/
+.npy
+swin_embeddings_corrected.h5
+pooled_embeddings_reduced.npy
+pooled_labels_sampled.npy
